@@ -1,0 +1,273 @@
+/* Header */
+.header {
+  height: 65px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #ddd;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 30px;
+}
+
+.header h1 {
+  color: #2563eb;
+  font-size: 24px;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.avatar {
+  width: 35px;
+  height: 35px;
+  background-color: #2563eb;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+}
+
+/* Main layout */
+.main-layout {
+  display: flex;
+  min-height: calc(100vh - 65px);
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  background-color: #1e293b;
+  color: white;
+  padding: 25px 15px;
+  flex-shrink: 0;
+}
+
+.sidebar h3 {
+  margin-bottom: 20px;
+  color: #94a3b8;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar li {
+  padding: 12px 15px;
+  margin-bottom: 5px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.sidebar li:hover,
+.sidebar li.active {
+  background-color: #334155;
+}
+
+/* Dashboard */
+.dashboard {
+  flex: 1;
+  padding: 30px;
+  min-width: 0;
+}
+
+.page-heading {
+  margin-bottom: 25px;
+}
+
+.page-heading h2 {
+  font-size: 26px;
+  margin-bottom: 8px;
+}
+
+.page-heading p {
+  color: #64748b;
+}
+
+/* Summary cards */
+.summary-section {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.summary-card {
+  background-color: white;
+  padding: 22px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.summary-card h3 {
+  font-size: 14px;
+  color: #64748b;
+  margin-bottom: 15px;
+}
+
+.summary-number {
+  font-size: 30px;
+  font-weight: bold;
+  color: #2563eb;
+}
+
+/* Assignment table */
+.assignment-section {
+  background-color: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  overflow-x: auto;
+}
+
+.assignment-section h2 {
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+
+.assignment-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.assignment-table th,
+.assignment-table td {
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+.assignment-table th {
+  color: #64748b;
+  font-size: 13px;
+}
+
+/* Status labels */
+.status {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.pending {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.progress {
+  background-color: #dbeafe;
+  color: #1e40af;
+}
+
+.completed {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+/* Responsive layout */
+@media (max-width: 900px) {
+  .summary-section {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .sidebar {
+    display: none;
+  }
+
+  .dashboard {
+    padding: 15px;
+  }
+
+  .summary-section {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Dashboard bottom layout */
+.dashboard-bottom {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  margin-top: 25px;
+}
+
+/* Upcoming assignments */
+.upcoming-section,
+.quick-links-section {
+  background-color: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.upcoming-section h2,
+.quick-links-section h2 {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.upcoming-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.upcoming-card {
+  padding: 15px;
+  background-color: #f8fafc;
+  border-left: 4px solid #2563eb;
+  border-radius: 6px;
+}
+
+.upcoming-card h3 {
+  font-size: 15px;
+  margin-bottom: 6px;
+}
+
+.upcoming-card p {
+  color: #64748b;
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+.upcoming-card span {
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+/* Quick links */
+.quick-links {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.quick-links a {
+  display: block;
+  padding: 14px;
+  background-color: #eff6ff;
+  color: #1d4ed8;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.quick-links a:hover {
+  background-color: #dbeafe;
+}
+
+/* Responsive layout */
+@media (max-width: 900px) {
+  .dashboard-bottom {
+    grid-template-columns: 1fr;
+  }
+}
